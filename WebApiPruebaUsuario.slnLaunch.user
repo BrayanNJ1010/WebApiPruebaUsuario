@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "1.PruebaUsuario\\1.PruebaUsuario.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "4.WebPruebaUsuario\\4.WebPruebaUsuario.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

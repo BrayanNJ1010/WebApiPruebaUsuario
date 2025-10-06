@@ -1,0 +1,12 @@
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\bin\Debug\net9.0\3.DataPruebaUsuario.deps.json
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\bin\Debug\net9.0\3.DataPruebaUsuario.dll
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\bin\Debug\net9.0\3.DataPruebaUsuario.pdb
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\obj\Debug\net9.0\3.DataPruebaUsuario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\obj\Debug\net9.0\3.DataPruebaUsuario.AssemblyInfoInputs.cache
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\obj\Debug\net9.0\3.DataPruebaUsuario.AssemblyInfo.cs
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\obj\Debug\net9.0\3.DataPruebaUsuario.csproj.CoreCompileInputs.cache
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\obj\Debug\net9.0\3.DataPruebaUsuario.dll
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\obj\Debug\net9.0\refint\3.DataPruebaUsuario.dll
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\obj\Debug\net9.0\3.DataPruebaUsuario.pdb
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\obj\Debug\net9.0\ref\3.DataPruebaUsuario.dll
+C:\Users\braya\source\repos\WebApiPruebaUsuario\3.DataPruebaUsuario\obj\Debug\net9.0\3.DataPruebaUsuario.csproj.AssemblyReference.cache

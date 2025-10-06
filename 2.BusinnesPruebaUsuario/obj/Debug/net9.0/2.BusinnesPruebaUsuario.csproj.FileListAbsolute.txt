@@ -1,0 +1,15 @@
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\bin\Debug\net9.0\2.BusinnesPruebaUsuario.deps.json
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\bin\Debug\net9.0\2.BusinnesPruebaUsuario.dll
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\bin\Debug\net9.0\2.BusinnesPruebaUsuario.pdb
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\bin\Debug\net9.0\3.DataPruebaUsuario.dll
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\bin\Debug\net9.0\3.DataPruebaUsuario.pdb
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\2.BusinnesPruebaUsuario.csproj.AssemblyReference.cache
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\2.BusinnesPruebaUsuario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\2.BusinnesPruebaUsuario.AssemblyInfoInputs.cache
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\2.BusinnesPruebaUsuario.AssemblyInfo.cs
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\2.BusinnesPruebaUsuario.csproj.CoreCompileInputs.cache
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\2.Businn.203FF3DE.Up2Date
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\2.BusinnesPruebaUsuario.dll
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\refint\2.BusinnesPruebaUsuario.dll
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\2.BusinnesPruebaUsuario.pdb
+C:\Users\braya\source\repos\WebApiPruebaUsuario\2.BusinnesPruebaUsuario\obj\Debug\net9.0\ref\2.BusinnesPruebaUsuario.dll

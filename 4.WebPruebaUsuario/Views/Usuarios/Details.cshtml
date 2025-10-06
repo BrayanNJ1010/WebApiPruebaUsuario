@@ -1,0 +1,31 @@
+﻿@model _4.WebPruebaUsuario.Models.Usuario
+
+@{
+    ViewData["Title"] = "Detalles de Usuario";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg rounded-3">
+        <div class="card-header bg-info text-white fw-bold">
+            🔍 Detalles de Usuario
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3">ID</dt>
+                <dd class="col-sm-9">@Model.Id</dd>
+
+                <dt class="col-sm-3">Nombre</dt>
+                <dd class="col-sm-9">@Model.Nombre</dd>
+
+                <dt class="col-sm-3">Fecha de Nacimiento</dt>
+                <dd class="col-sm-9">@Model.FechaNacimiento.ToShortDateString()</dd>
+
+                <dt class="col-sm-3">Sexo</dt>
+                <dd class="col-sm-9">@Model.Sexo</dd>
+            </dl>
+
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">✏ Editar</a>
+            <a asp-action="Index" class="btn btn-secondary">↩ Volver</a>
+        </div>
+    </div>
+</div>

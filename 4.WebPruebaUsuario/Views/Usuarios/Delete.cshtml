@@ -1,0 +1,34 @@
+﻿@model _4.WebPruebaUsuario.Models.Usuario
+
+@{
+    ViewData["Title"] = "Eliminar Usuario";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-danger rounded-3">
+        <div class="card-header bg-danger text-white fw-bold">
+            ⚠ Eliminar Usuario
+        </div>
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                    {
+                        <p>@error.ErrorMessage</p>
+                    }
+                </div>
+            }
+
+            <h5>¿Estás seguro que deseas eliminar al usuario <strong>@Model.Nombre</strong>?</h5>
+            <p class="text-muted">Esta acción no se puede deshacer.</p>
+
+            <form asp-action="DeleteConfirmed" method="post">
+                @Html.AntiForgeryToken()
+                <input type="hidden" asp-for="Id" />
+                <button type="submit" class="btn btn-danger">🗑 Eliminar</button>
+                <a asp-action="Index" class="btn btn-secondary">↩ Cancelar</a>
+            </form>
+        </div>
+    </div>
+</div>

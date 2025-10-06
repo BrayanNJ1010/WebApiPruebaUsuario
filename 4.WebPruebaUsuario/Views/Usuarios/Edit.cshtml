@@ -1,0 +1,58 @@
+﻿@model _4.WebPruebaUsuario.Models.Usuario
+
+@{
+    ViewData["Title"] = "Editar Usuario";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg rounded-3">
+        <div class="card-header bg-warning fw-bold text-dark">
+            <i class="bi bi-pencil-square"></i> ✏ Editar Usuario
+        </div>
+        <div class="card-body">
+            <form asp-action="Edit" method="post">
+                <!-- Campo oculto Id -->
+                <input type="hidden" asp-for="Id" />
+
+                <!-- Campo Nombre -->
+                <div class="mb-3">
+                    <label asp-for="Nombre" class="form-label fw-bold"></label>
+                    <input asp-for="Nombre" class="form-control" required />
+                    <span asp-validation-for="Nombre" class="text-danger"></span>
+                </div>
+
+                <!-- Campo FechaNacimiento -->
+                <div class="mb-3">
+                    <label asp-for="FechaNacimiento" class="form-label fw-bold"></label>
+                    <input asp-for="FechaNacimiento" type="date" class="form-control" required />
+                    <span asp-validation-for="FechaNacimiento" class="text-danger"></span>
+                </div>
+
+                <!-- Campo Sexo -->
+                <div class="mb-3">
+                    <label asp-for="Sexo" class="form-label fw-bold"></label>
+                    <select asp-for="Sexo" class="form-select" required>
+                        <option value="">-- Seleccione --</option>
+                        <option value="M">Masculino ♂️</option>
+                        <option value="F">Femenino ♀️</option>
+                    </select>
+                    <span asp-validation-for="Sexo" class="text-danger"></span>
+                </div>
+
+                <!-- Botones -->
+                <div class="d-flex justify-content-between">
+                    <button type="submit" class="btn btn-warning text-dark">
+                        <i class="bi bi-save"></i> Guardar Cambios
+                    </button>
+                    <a asp-action="Index" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left-circle"></i> Volver
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

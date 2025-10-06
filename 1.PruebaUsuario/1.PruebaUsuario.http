@@ -1,0 +1,11 @@
+@1.PruebaUsuario_HostAddress = https://localhost:7077
+@_1.PruebaUsuario_HostAddress = http://localhost:5286
+
+GET {{_1.PruebaUsuario_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{1.PruebaUsuario_HostAddress}}/api/usuario
+
+###
